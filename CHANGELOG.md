@@ -6,7 +6,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions: [Sem
 
 ### Added
 
-- [#53](https://github.com/maxulysse/nf-arts/pull/53): An `xmas` style: the run as a Christmas tree in the snow, with an `xmas` palette.
+- [#53](https://github.com/maxulysse/nf-arts/pull/53): An `xmas` style: each task is a bauble on a Christmas tree, with an `xmas` palette.
 
 ### Changed
 

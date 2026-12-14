@@ -188,7 +188,7 @@ class StylesTest extends Specification {
         svg('iris').count('<polyline ') == tiles.size() + 1
         svg('iris').count('<circle ') == 2
         svg('hive').count('<circle ') == tiles.size()
-        // a bauble per task unless it failed, the snowflakes and the star's glow, a ring for each of the 4 tiers
+        // a bauble per task that did not fail, 160 snowflakes and a glow ring per tier (4)
         svg('xmas').count('<circle ') == tiles.size() - failed + 160 + 4
     }
 
