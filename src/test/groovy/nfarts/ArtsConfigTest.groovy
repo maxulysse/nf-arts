@@ -60,6 +60,7 @@ class ArtsConfigTest extends Specification {
         'iris'        | 'ocean'
         'mondrian'    | 'mondrian'
         'radial'      | 'viridis'
+        'xmas'        | 'xmas'
     }
 
     def 'a set palette should win over the style default' () {

@@ -30,7 +30,7 @@ class ArtsConfig implements ConfigScope {
     final String file
 
     @ConfigOption
-    @Description('Art style: `butterfly`, `flowfield`, `ginkgo`, `hilbert`, `hive`, `iris`, `mondrian`, `phyllotaxis`, `radial`, `ridgeline` or `tree` (default: `radial`).')
+    @Description('Art style: `butterfly`, `flowfield`, `ginkgo`, `hilbert`, `hive`, `iris`, `mondrian`, `phyllotaxis`, `radial`, `ridgeline`, `tree` or `xmas` (default: `radial`).')
     final String style
 
     @ConfigOption

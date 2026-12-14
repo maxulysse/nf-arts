@@ -27,6 +27,7 @@ class Artist {
         radial     : new RadialStyle(),
         ridgeline  : new RidgelineStyle(),
         tree       : new TreeStyle(),
+        xmas       : new XmasStyle(),
     ] as Map<String, Style>
 
     static final String VERSION = version()

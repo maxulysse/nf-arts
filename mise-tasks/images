@@ -6,14 +6,14 @@
 set -euo pipefail
 
 BUCKET=s3://nf-core-awsmegatests
-ALL='butterfly flowfield ginkgo hilbert hive iris mondrian phyllotaxis radial ridgeline tree'
+ALL='butterfly flowfield ginkgo hilbert hive iris mondrian phyllotaxis radial ridgeline tree xmas'
 
 # render <image prefix> <palette> <source option> <source> <styles>
 render() {
     local name=$1 palette=$2 from=$3 source=$4 style size
     for style in $5; do
         case $style in
-            flowfield|ginkgo|mondrian|phyllotaxis|ridgeline|tree) size=600 ;;
+            flowfield|ginkgo|mondrian|phyllotaxis|ridgeline|tree|xmas) size=600 ;;
             *) size=800 ;;
         esac
         # mondrian keeps its own palette

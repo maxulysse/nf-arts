@@ -19,6 +19,7 @@ class StylesTest extends Specification {
         radial:      '9343dca8c3de9aad83235cc1e877804d',
         ridgeline:   'e3914331ece14c44ad3148f1d3c037b3',
         tree:        '315b107bb2e8954a9434156919f5ec05',
+        xmas:        '7c17ddc8c830bae0f8fa1253da840b91',
     ]
 
     def 'hilbert curve should visit every cell once with unit steps' () {
@@ -187,6 +188,8 @@ class StylesTest extends Specification {
         svg('iris').count('<polyline ') == tiles.size() + 1
         svg('iris').count('<circle ') == 2
         svg('hive').count('<circle ') == tiles.size()
+        // a bauble per task unless it failed, the snowflakes and the star's glow, a ring for each of the 4 tiers
+        svg('xmas').count('<circle ') == tiles.size() - failed + 160 + 4
     }
 
     def 'hive should give every process its own slot' () {
