@@ -28,10 +28,12 @@ class Palette {
         rainbow: ['#0b0b12', '#e8343a', '#f7862b', '#f9d423', '#3fb950', '#2f80ed', '#8e44ad'],
         sunset : ['#10122b', '#2d3f8f', '#5f6fb8', '#e8826a', '#e8452c', '#b3201f'],
         viridis: ['#0b0b12', '#5b2a86', '#3b528b', '#21918c', '#5ec962', '#fde725'],
+        // red, gold, silver, blue and crimson baubles on a winter night
+        xmas   : ['#0b1a33', '#e63946', '#f4c430', '#e8eef2', '#4ea8de', '#c1121f'],
     ]
 
     // colors cycle by process instead of blending
-    private static final Set<String> DISCRETE = ['monarch', 'mondrian', 'okabe'] as Set<String>
+    private static final Set<String> DISCRETE = ['monarch', 'mondrian', 'okabe', 'xmas'] as Set<String>
 
     final String background
     final List<Color> colors

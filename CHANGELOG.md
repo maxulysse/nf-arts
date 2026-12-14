@@ -4,6 +4,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions: [Sem
 
 ## v1.2.0-dev
 
+### Added
+
+- [#53](https://github.com/maxulysse/nf-arts/pull/53): An `xmas` style: each task is a bauble on a Christmas tree, with an `xmas` palette.
+
 ### Changed
 
 - [#48](https://github.com/maxulysse/nf-arts/pull/48): `CONTRIBUTING.md` lists every release step, including the tag and GitHub release, and the version is back to `-dev`.

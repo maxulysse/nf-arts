@@ -6,11 +6,11 @@ nf-arts draws from a few numbers per task. Nothing about your data, samples, inp
 
 | Field | Read from | Used for |
 | --- | --- | --- |
-| Process name | the process, without the task tag | Grouping tasks and picking colors, in start order. In `hive`, the order also sets each process's place on the spokes. In `butterfly`, a process's task count also sets its cell's width and its margin spot. Never written into the image. |
+| Process name | the process, without the task tag | Grouping tasks and picking colors, in start order. In `hive`, the order also sets each process's place on the spokes. In `butterfly`, a process's task count also sets its cell's width and its margin spot. In `xmas`, a tier's task count also sets its width, and the process count sets the star's points and glow rings. Never written into the image. |
 | Start time | `start`, else `submit` | Position in time, relative to the first task of the run. A task with neither sits at the start of the run. In `hive`, also which task a curve links to. |
-| Duration | `realtime`, else `duration` | Length of the shape. In `iris`, also the ring's shape and the highlight's position. In `butterfly`, also wing size, outline and tails. In `hive`, also which task a curve links to. |
+| Duration | `realtime`, else `duration` | Length of the shape. In `iris`, also the ring's shape and the highlight's position. In `butterfly`, also wing size, outline and tails. In `hive`, also which task a curve links to. In `xmas`, also how far a process's branches reach. |
 | Peak memory | `peak_rss` | Width or size of the shape, on a log scale. In `butterfly`, also where the eyespots sit. In `hive`, also the position along a spoke. |
-| Status | `status`, or cached | Opacity; failed tasks are thinner, smaller, hollow or leafless, or bite a butterfly's wing. |
+| Status | `status`, or cached | Opacity; failed tasks are thinner, smaller, hollow, leafless or bare, or bite a butterfly's wing. In `xmas`, failed tasks also dim the star's glow. |
 
 Everything else is ignored, in live runs, history renders and trace files alike: task names and tags (where sample IDs usually are), inputs, outputs, work directories, scripts, exit codes, CPU usage, I/O, hashes, containers and parameters.
 
