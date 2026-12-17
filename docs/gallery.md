@@ -17,6 +17,7 @@ Every image here comes from a real run, rendered with `render`: the nf-core/rnav
 | radial | ![](images/test-rnavar-radial.png) | ![](images/megatest-rnavar-radial.png) | ![](images/megatest-sarek-radial.png) |
 | ridgeline | ![](images/test-rnavar-ridgeline.png) | ![](images/megatest-rnavar-ridgeline.png) | ![](images/megatest-sarek-ridgeline.png) |
 | tree | ![](images/test-rnavar-tree.png) | ![](images/megatest-rnavar-tree.png) | ![](images/megatest-sarek-tree.png) |
+| xmas | ![](images/test-rnavar-xmas.png) | ![](images/megatest-rnavar-xmas.png) | ![](images/megatest-sarek-xmas.png) |
 
 The rnavar images use the `nfcore` palette, sarek `magma`, and mondrian its own `mondrian` palette.
 
